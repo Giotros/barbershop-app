@@ -25,3 +25,7 @@ npm-debug.log*
 .vscode/
 .idea/
 *.swp
+# Additions to merge into .gitignore (skip lines already present)
+.env.*
+!.env.example
+*.sqlite
